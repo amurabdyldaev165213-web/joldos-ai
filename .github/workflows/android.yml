@@ -1,4 +1,4 @@
-name: Build JolDos AI APK
+Build JolDos AI APK
 
 on:
   workflow_dispatch:
